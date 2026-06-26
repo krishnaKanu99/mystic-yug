@@ -1,0 +1,91 @@
+.page-404 {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 140px 24px 100px;
+  position: relative;
+  overflow: hidden;
+}
+.nf-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 60% 50% at 50% 40%, rgba(201, 168, 76, .09), transparent 65%);
+}
+.page-404 .nf-eyebrow {
+  font-family: var(--fu), sans-serif;
+  font-size: 11px;
+  letter-spacing: .35em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 1;
+}
+.page-404 .nf-title {
+  font-family: var(--fd), serif;
+  font-weight: 300;
+  line-height: .95;
+  position: relative;
+  z-index: 1;
+}
+.page-404 .nf-num {
+  display: block;
+  font-size: clamp(96px, 18vw, 220px);
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(201, 168, 76, .4);
+}
+.page-404 .nf-em {
+  display: block;
+  font-style: italic;
+  color: var(--gold);
+  font-size: clamp(28px, 4vw, 52px);
+  margin-top: 8px;
+}
+.page-404 .nf-sub {
+  font-family: var(--fd), serif;
+  font-size: clamp(16px, 2vw, 20px);
+  font-style: italic;
+  color: var(--muted);
+  max-width: 440px;
+  line-height: 1.7;
+  margin: 28px 0 44px;
+  position: relative;
+  z-index: 1;
+}
+.page-404 .nf-btns {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+.page-404 .nf-btn-g {
+  font-family: var(--fu), sans-serif;
+  font-size: 11px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  background: var(--gold);
+  color: var(--ink);
+  padding: 15px 40px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background .3s;
+}
+.page-404 .nf-btn-g:hover { background: var(--gold-l); }
+.page-404 .nf-btn-o {
+  font-family: var(--fu), sans-serif;
+  font-size: 11px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--parch);
+  padding: 15px 40px;
+  border: 1px solid rgba(245, 239, 224, .22);
+  text-decoration: none;
+  transition: all .3s;
+}
+.page-404 .nf-btn-o:hover { border-color: var(--gold); color: var(--gold); }
